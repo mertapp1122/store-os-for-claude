@@ -1,0 +1,1 @@
+Reports Claude (Opus) wrote on this synthetic store on 3–4 December 2026: the 7 loops and the reorder list (2026-12-03-*), and /audit with the four loop reports it ran (2026-12-04-*). Synthetic data, not a real store.

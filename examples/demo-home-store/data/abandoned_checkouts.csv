@@ -1,0 +1,47 @@
+checkout_id,created_at,device,last_step,items,cart_value,email_consent,returning_customer
+ac-1000,2026-12-02T10:55,desktop,shipping,Wall Mirror Round 60cm + Wool Area Rug 160x230,488,yes,no
+ac-1001,2026-12-02T18:07,desktop,shipping,Rattan Laundry Basket,58,no,no
+ac-1002,2026-12-02T09:16,desktop,cart,Cast Iron Casserole + Velvet Cushion Cover + Bamboo Bath Mat,194,yes,yes
+ac-1003,2026-12-02T17:59,mobile,payment,Bamboo Bath Mat + Ceramic Table Lamp,155,no,no
+ac-1004,2026-12-02T08:09,mobile,cart,Ceramic Table Lamp + Cast Iron Casserole + Percale Duvet Cover,347,yes,no
+ac-1005,2026-12-02T18:25,mobile,cart,Ceramic Table Lamp + Ceramic Vase Tall + Velvet Cushion Cover,202,no,yes
+ac-1006,2026-12-02T20:11,mobile,shipping,Cotton Bath Towel Set,64,yes,yes
+ac-1007,2026-12-02T14:35,mobile,shipping,Velvet Cushion Cover,29,no,no
+ac-1008,2026-12-02T18:10,mobile,shipping,Cotton Bath Towel Set + Ceramic Table Lamp + Cast Iron Casserole,312,yes,yes
+ac-1009,2026-12-02T12:27,mobile,payment,Glass Storage Jar Set,34,yes,yes
+ac-1010,2026-12-02T17:45,mobile,shipping,Stoneware Mug Set (4) + Glass Storage Jar Set,76,yes,no
+ac-1011,2026-12-02T13:35,mobile,cart,Linen Throw Blanket + Stoneware Mug Set (4) + Oak Serving Board,169,no,yes
+ac-1012,2026-12-02T23:19,desktop,shipping,Linen Throw Blanket,89,no,no
+ac-1013,2026-12-02T13:00,mobile,shipping,Linen Throw Blanket,89,yes,yes
+ac-1014,2026-12-02T21:15,mobile,shipping,Pendant Light Rattan,159,no,no
+ac-1015,2026-12-02T10:42,mobile,cart,Pendant Light Rattan + Glass Storage Jar Set,193,yes,no
+ac-1016,2026-12-02T23:37,mobile,shipping,Glass Storage Jar Set,34,no,yes
+ac-1017,2026-12-02T23:30,mobile,cart,Velvet Cushion Cover + Stoneware Mug Set (4),71,yes,yes
+ac-1018,2026-12-02T10:12,desktop,shipping,Ceramic Vase Tall + Wall Mirror Round 60cm,193,yes,yes
+ac-1019,2026-12-02T12:38,mobile,payment,Cast Iron Casserole + Ceramic Table Lamp + Rattan Laundry Basket,306,yes,no
+ac-1020,2026-12-02T15:18,desktop,shipping,Percale Duvet Cover,99,yes,no
+ac-1021,2026-12-02T14:07,mobile,payment,Cast Iron Casserole,129,yes,yes
+ac-1022,2026-12-02T23:13,mobile,payment,Ceramic Table Lamp + Linen Throw Blanket,208,no,yes
+ac-1023,2026-12-02T14:42,desktop,shipping,Rattan Laundry Basket,58,yes,yes
+ac-1024,2026-12-02T22:23,mobile,payment,Oak Serving Board + Rattan Laundry Basket,96,no,no
+ac-1025,2026-12-02T17:58,desktop,cart,Ceramic Vase Tall,54,yes,no
+ac-1026,2026-12-02T22:44,mobile,shipping,Oak Serving Board + Cotton Bath Towel Set + Wool Area Rug 160x230,451,yes,no
+ac-1027,2026-12-02T09:01,desktop,cart,Glass Storage Jar Set,34,yes,no
+ac-1028,2026-12-02T14:42,desktop,cart,Linen Throw Blanket,89,yes,no
+ac-1029,2026-12-02T21:08,mobile,payment,Ceramic Table Lamp,119,no,no
+ac-1030,2026-12-02T23:15,desktop,shipping,Velvet Cushion Cover + Ceramic Vase Tall + Cast Iron Casserole,212,no,no
+ac-1031,2026-12-02T21:37,desktop,payment,Velvet Cushion Cover + Ceramic Vase Tall,83,yes,no
+ac-1032,2026-12-02T15:12,mobile,shipping,Cotton Bath Towel Set,64,yes,no
+ac-1033,2026-12-02T20:29,mobile,shipping,Stoneware Mug Set (4),42,yes,no
+ac-1034,2026-12-02T21:46,desktop,shipping,Percale Duvet Cover,99,yes,no
+ac-1035,2026-12-02T11:31,mobile,cart,Cast Iron Casserole,129,no,no
+ac-1036,2026-12-02T12:41,mobile,shipping,Scented Soy Candle,24,yes,no
+ac-1037,2026-12-02T13:32,mobile,cart,Scented Soy Candle + Ceramic Table Lamp,143,yes,no
+ac-1038,2026-12-02T19:33,mobile,cart,Percale Duvet Cover + Wool Area Rug 160x230 + Stoneware Mug Set (4),490,yes,no
+ac-1039,2026-12-02T22:32,mobile,shipping,Pendant Light Rattan + Percale Duvet Cover,258,no,no
+ac-1040,2026-12-02T13:11,desktop,cart,Cast Iron Casserole + Glass Storage Jar Set,163,yes,yes
+ac-1041,2026-12-02T22:41,desktop,shipping,Cotton Bath Towel Set,64,no,yes
+ac-1042,2026-12-02T23:13,mobile,cart,Ceramic Vase Tall + Velvet Cushion Cover + Percale Duvet Cover,182,yes,no
+ac-1043,2026-12-02T09:57,mobile,cart,Wool Area Rug 160x230 + Ceramic Table Lamp,468,no,yes
+ac-1044,2026-12-02T09:28,desktop,cart,Rattan Laundry Basket + Ceramic Vase Tall,112,yes,yes
+ac-1045,2026-12-02T11:49,desktop,shipping,Bamboo Bath Mat + Percale Duvet Cover,135,no,no
